@@ -1,0 +1,694 @@
+/* ====================================
+   deltron.css — Catálogo Deltron
+   Colores: azul corporativo, blanco, gris
+   ==================================== */
+
+.deltron-page{
+    font-family:Inter, system-ui, -apple-system, sans-serif;
+    background:#f4f6f8;
+    color:#333;
+}
+
+.deltron-page .navbar{
+    background:#1a237e;
+}
+
+/* ============ HERO ============ */
+.deltron-hero{
+    background:linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%);
+    padding:48px 24px;
+    text-align:center;
+}
+
+.deltron-hero-content{
+    max-width:800px;
+    margin:0 auto;
+}
+
+.deltron-hero-tag{
+    display:inline-block;
+    padding:5px 14px;
+    background:rgba(255,255,255,.15);
+    border-radius:20px;
+    color:#fff;
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.deltron-hero h1{
+    margin-top:16px;
+    color:#fff;
+    font-size:40px;
+    font-weight:900;
+    line-height:1.15;
+}
+
+.deltron-hero h1 span{
+    color:#ffd54f;
+}
+
+.deltron-hero p{
+    margin-top:12px;
+    color:rgba(255,255,255,.8);
+    font-size:17px;
+    line-height:1.5;
+}
+
+/* ============ CONTAINER ============ */
+.deltron-container{
+    max-width:1360px;
+    margin:0 auto;
+    padding:28px 20px 40px;
+}
+
+.deltron-layout{
+    display:grid;
+    grid-template-columns:240px 1fr;
+    gap:28px;
+    align-items:start;
+}
+
+/* ============ SIDEBAR ============ */
+.deltron-sidebar-inner{
+    position:sticky;
+    top:20px;
+    background:#fff;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 2px 12px rgba(0,0,0,.06);
+}
+
+.deltron-sidebar-title{
+    font-size:16px;
+    font-weight:800;
+    color:#1a237e;
+    margin-bottom:18px;
+    padding-bottom:14px;
+    border-bottom:2px solid #e8eaf6;
+}
+
+.deltron-sidebar-title i{
+    margin-right:8px;
+}
+
+.deltron-search{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:0 12px;
+    background:#f5f7fa;
+    border:1px solid #e0e0e0;
+    border-radius:8px;
+    transition:border-color .2s;
+}
+
+.deltron-search:focus-within{
+    border-color:#1a237e;
+}
+
+.deltron-search i{
+    color:#999;
+    font-size:14px;
+}
+
+.deltron-search input{
+    flex:1;
+    padding:10px 0;
+    background:transparent;
+    border:0;
+    outline:0;
+    font-size:14px;
+    font-family:inherit;
+    color:#333;
+}
+
+.deltron-search input::placeholder{
+    color:#aaa;
+}
+
+.deltron-search-clear{
+    color:#999;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.deltron-search-clear:hover{
+    color:#e53935;
+}
+
+.deltron-filter-section{
+    margin-top:20px;
+}
+
+.deltron-filter-section h4{
+    font-size:12px;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:.5px;
+    color:#1a237e;
+    margin-bottom:8px;
+}
+
+.deltron-filter-options{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    max-height:240px;
+    overflow-y:auto;
+}
+
+.deltron-filter-options::-webkit-scrollbar{
+    width:4px;
+}
+
+.deltron-filter-options::-webkit-scrollbar-thumb{
+    background:#ddd;
+    border-radius:4px;
+}
+
+.deltron-filter-link{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:7px 10px;
+    border-radius:6px;
+    color:#555;
+    font-size:13px;
+    text-decoration:none;
+    transition:all .15s;
+}
+
+.deltron-filter-link:hover{
+    background:#f0f2f8;
+    color:#1a237e;
+}
+
+.deltron-filter-link.active{
+    background:#e8eaf6;
+    color:#1a237e;
+    font-weight:700;
+}
+
+.deltron-filter-link span{
+    color:#aaa;
+    font-size:11px;
+}
+
+.deltron-filter-link.active span{
+    color:#7986cb;
+}
+
+/* ============ TOOLBAR ============ */
+.deltron-toolbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding:14px 18px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 2px 12px rgba(0,0,0,.06);
+    margin-bottom:20px;
+    flex-wrap:wrap;
+}
+
+.deltron-toolbar-left{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.deltron-count{
+    color:#777;
+    font-size:14px;
+}
+
+.deltron-count strong{
+    color:#1a237e;
+    font-weight:800;
+}
+
+.deltron-filter-mobile{
+    display:none;
+    align-items:center;
+    gap:6px;
+    padding:7px 14px;
+    background:#f5f7fa;
+    border:1px solid #e0e0e0;
+    border-radius:8px;
+    color:#555;
+    font-size:13px;
+    font-weight:600;
+    cursor:pointer;
+    font-family:inherit;
+    transition:all .15s;
+}
+
+.deltron-filter-mobile:hover{
+    border-color:#1a237e;
+    color:#1a237e;
+}
+
+.deltron-toolbar-right{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.deltron-sort,
+.deltron-perpage{
+    color:#888;
+    font-size:13px;
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.deltron-sort select,
+.deltron-perpage select{
+    padding:6px 30px 6px 10px;
+    background:#f9fafb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23999'/%3E%3C/svg%3E") no-repeat right 8px center;
+    border:1px solid #e0e0e0;
+    border-radius:6px;
+    color:#444;
+    font-size:13px;
+    font-family:inherit;
+    appearance:none;
+    cursor:pointer;
+    transition:border-color .15s;
+}
+
+.deltron-sort select:focus,
+.deltron-perpage select:focus{
+    border-color:#1a237e;
+    outline:0;
+}
+
+/* ============ GRID ============ */
+.deltron-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+/* ============ CARD ============ */
+.deltron-card{
+    display:flex;
+    flex-direction:column;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 2px 12px rgba(0,0,0,.06);
+    transition:transform .25s, box-shadow .25s;
+    animation:deltronCardIn .35s ease backwards;
+}
+
+@keyframes deltronCardIn{
+    from{ opacity:0; transform:translateY(12px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+.deltron-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 28px rgba(26,35,126,.12);
+}
+
+.deltron-card-img{
+    position:relative;
+    width:100%;
+    height:200px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fafbfc;
+    padding:20px;
+    border-bottom:1px solid #f0f0f0;
+}
+
+.deltron-card-img img{
+    max-width:100%;
+    max-height:100%;
+    object-fit:contain;
+    transition:transform .25s;
+}
+
+.deltron-card:hover .deltron-card-img img{
+    transform:scale(1.06);
+}
+
+.deltron-card-brand{
+    position:absolute;
+    bottom:10px;
+    left:10px;
+    padding:3px 9px;
+    background:rgba(26,35,126,.85);
+    color:#fff;
+    font-size:10px;
+    font-weight:700;
+    border-radius:4px;
+    letter-spacing:.3px;
+}
+
+.deltron-card-body{
+    flex:1;
+    padding:16px 16px 0;
+    display:flex;
+    flex-direction:column;
+}
+
+.deltron-card-name{
+    color:#222;
+    font-size:14px;
+    font-weight:600;
+    line-height:1.35;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+}
+
+.deltron-card-code{
+    margin-top:4px;
+    color:#999;
+    font-size:11px;
+    min-height:17px;
+}
+
+.deltron-card-price{
+    margin-top:10px;
+    display:flex;
+    align-items:baseline;
+    gap:3px;
+}
+
+.deltron-price-soles{
+    color:#1a237e;
+    font-size:14px;
+    font-weight:700;
+}
+
+.deltron-price-amount{
+    color:#1a237e;
+    font-size:22px;
+    font-weight:900;
+    letter-spacing:-.5px;
+}
+
+.deltron-price-consult{
+    color:#f57c00;
+    font-size:14px;
+    font-weight:700;
+}
+
+.deltron-card-stock{
+    margin-top:6px;
+    font-size:12px;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+.deltron-card-stock i{
+    font-size:7px;
+}
+
+.deltron-card-stock.disponible{ color:#2e7d32; }
+.deltron-card-stock.agotado{ color:#c62828; }
+.deltron-card-stock.consultar{ color:#e65100; }
+
+.deltron-card-actions{
+    display:flex;
+    gap:8px;
+    padding:14px 16px 16px;
+    margin-top:auto;
+}
+
+.deltron-btn-detail,
+.deltron-btn-buy{
+    flex:1;
+    padding:9px 0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    border-radius:8px;
+    font-size:12px;
+    font-weight:700;
+    text-decoration:none;
+    transition:all .2s;
+}
+
+.deltron-btn-detail{
+    background:#f5f7fa;
+    border:1px solid #e0e0e0;
+    color:#555;
+}
+
+.deltron-btn-detail:hover{
+    background:#e8eaf6;
+    border-color:#c5cae9;
+    color:#1a237e;
+}
+
+.deltron-btn-buy{
+    background:#1a237e;
+    color:#fff;
+}
+
+.deltron-btn-buy:hover{
+    background:#283593;
+    transform:scale(1.02);
+}
+
+/* ============ EMPTY ============ */
+.deltron-empty{
+    grid-column:1/-1;
+    text-align:center;
+    padding:60px 20px;
+    color:#999;
+}
+
+.deltron-empty i{
+    font-size:48px;
+    color:#ddd;
+    margin-bottom:16px;
+}
+
+.deltron-empty h3{
+    color:#555;
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+.deltron-empty p{
+    color:#999;
+    margin-bottom:20px;
+}
+
+.deltron-btn-reset{
+    display:inline-flex;
+    padding:10px 24px;
+    background:#1a237e;
+    color:#fff;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:700;
+    transition:background .2s;
+}
+
+.deltron-btn-reset:hover{
+    background:#283593;
+}
+
+/* ============ PAGINATION ============ */
+.deltron-pagination{
+    margin-top:28px;
+    display:flex;
+    justify-content:center;
+}
+
+.deltron-pagination nav{
+    display:flex;
+    gap:4px;
+}
+
+.deltron-pagination a,
+.deltron-pagination span{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-width:36px;
+    height:36px;
+    padding:0 10px;
+    background:#fff;
+    border:1px solid #e0e0e0;
+    border-radius:8px;
+    color:#555;
+    font-size:13px;
+    font-weight:600;
+    text-decoration:none;
+    transition:all .15s;
+}
+
+.deltron-pagination a:hover{
+    border-color:#1a237e;
+    color:#1a237e;
+}
+
+.deltron-pagination span:not([class]){
+    border-color:#1a237e;
+    background:#1a237e;
+    color:#fff;
+}
+
+.deltron-pagination span.disabled{
+    opacity:.4;
+    cursor:default;
+}
+
+/* ============ BANNER ============ */
+.deltron-banner{
+    max-width:1360px;
+    margin:0 auto 40px;
+    padding:0 20px;
+}
+
+.deltron-banner-content{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:24px 32px;
+    background:linear-gradient(135deg, #1a237e, #283593);
+    border-radius:16px;
+    color:#fff;
+    flex-wrap:wrap;
+}
+
+.deltron-banner-icon{
+    width:60px;
+    height:60px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(255,255,255,.15);
+    border-radius:50%;
+    font-size:28px;
+}
+
+.deltron-banner-text{
+    flex:1;
+    min-width:200px;
+}
+
+.deltron-banner-text h3{
+    font-size:20px;
+    font-weight:800;
+}
+
+.deltron-banner-text p{
+    margin-top:4px;
+    font-size:14px;
+    opacity:.85;
+}
+
+.deltron-banner-btn{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:12px 24px;
+    background:#25d366;
+    border-radius:10px;
+    color:#fff;
+    font-weight:700;
+    font-size:14px;
+    text-decoration:none;
+    transition:transform .2s, box-shadow .2s;
+    white-space:nowrap;
+}
+
+.deltron-banner-btn:hover{
+    transform:scale(1.03);
+    box-shadow:0 6px 20px rgba(37,211,102,.3);
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1200px){
+    .deltron-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media (max-width:1024px){
+    .deltron-layout{
+        grid-template-columns:1fr;
+    }
+
+    .deltron-sidebar{
+        display:none;
+        position:fixed;
+        inset:0;
+        z-index:1000;
+        background:rgba(0,0,0,.5);
+        padding:20px;
+    }
+
+    .deltron-sidebar.open{
+        display:block;
+    }
+
+    .deltron-sidebar-inner{
+        max-width:320px;
+        margin-left:auto;
+        height:100%;
+        overflow-y:auto;
+        border-radius:16px 0 0 16px;
+    }
+
+    .deltron-filter-mobile{
+        display:flex;
+    }
+}
+
+@media (max-width:768px){
+    .deltron-hero h1{
+        font-size:28px;
+    }
+
+    .deltron-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:14px;
+    }
+
+    .deltron-toolbar{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .deltron-toolbar-right{
+        justify-content:space-between;
+    }
+
+    .deltron-banner-content{
+        flex-direction:column;
+        text-align:center;
+        padding:24px 20px;
+    }
+}
+
+@media (max-width:480px){
+    .deltron-grid{
+        grid-template-columns:1fr;
+    }
+
+    .deltron-hero{
+        padding:32px 16px;
+    }
+
+    .deltron-container{
+        padding:16px 12px 32px;
+    }
+}

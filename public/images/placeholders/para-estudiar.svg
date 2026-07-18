@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="12" fill="#1565c0"/>
+  <path d="M100 50L50 80l50 30 50-30-50-30z" fill="white" opacity="0.9"/>
+  <path d="M50 80v30l50 30 50-30V80" fill="none" stroke="white" stroke-width="3"/>
+  <path d="M80 90l-20 12v30l20-12V90z" fill="white" opacity="0.7"/>
+  <path d="M120 90l20 12v30l-20-12V90z" fill="white" opacity="0.7"/>
+  <path d="M100 80v25" stroke="white" stroke-width="3"/>
+</svg>
